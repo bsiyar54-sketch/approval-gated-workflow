@@ -29,5 +29,3 @@ python3 -m unittest -v
 The local operator explicitly approves the frozen category and destination already on the ticket. The CLI refuses attempts to reuse the ticket ID for a different category. SQLite serialises writers; the approval check, unique effect insert, and state update share one transaction. The tests exercise a restart across CLI processes, concurrent retries, refusal, and a simulated database write failure.
 
 This is not authentication: anyone who can invoke the local CLI or edit the database can bypass the intended role. There is no external effect, tamper-resistant audit trail, queue service, personal data, or production deployment. The single-effect property applies only to the local database, not to email, payments, or other remote actions.
-
-This is an AI-assisted portfolio starter. Run the demo yourself and document the changes and tests you personally complete before presenting it. See [LEARNING.md](LEARNING.md).
